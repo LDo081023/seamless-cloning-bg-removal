@@ -1,0 +1,6 @@
+numpy>=1.26
+opencv-python>=4.9
+Pillow>=10.0
+streamlit>=1.36
+# Tùy chọn cho phương pháp AI:
+# rembg[cpu]>=2.0.57
